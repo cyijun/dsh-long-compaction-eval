@@ -57,4 +57,4 @@ See the full [Chinese protocol](docs/protocol.zh.md) and [Chinese guide](README.
 - Do not pool experimental model aliases across dates without a model fingerprint or date block.
 - Report natural-threshold and forced-pressure experiments separately.
 
-MIT licensed. The optical provider and this evaluator are independent experiments, not official DeepSeek releases.
+Licensed under [MITNC-1.0](LICENSE). The optical provider and this evaluator are independent experiments, not official DeepSeek releases.

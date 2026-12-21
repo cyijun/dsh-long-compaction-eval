@@ -118,4 +118,4 @@ harbor run \
 
 ## 许可与安全
 
-代码使用 MIT 许可证。API key、原始数据集、运行结果、session 日志和附件目录均不应提交。光学插件是独立实验项目，不是 DeepSeek 官方发布。
+代码使用 [MITNC-1.0](LICENSE) 许可证。API key、原始数据集、运行结果、session 日志和附件目录均不应提交。光学插件是独立实验项目，不是 DeepSeek 官方发布。
